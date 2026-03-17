@@ -233,7 +233,8 @@
         let newMessage = document.createElement("p");
         newMessage.textContent = message;
         newMessage.style.color = "#333";
-        newMessage.style.background = "#f1f1f1";
+        newMessage.style.background = "rgba(200,169,126,0.2)";
+        newMessage.style.color = "#1a3a42";
         chatBody.appendChild(newMessage);
 
         let chatId = getChatId();
@@ -248,7 +249,7 @@
           let botMessage = document.createElement("p");
           botMessage.innerHTML = data.output || "Sorry, I couldn't understand that.";
           botMessage.style.color = "#fff";
-          botMessage.style.background = "#854fff";
+          botMessage.style.background = "#1a3a42";
           botMessage.style.marginTop = "10px";
           chatBody.appendChild(botMessage);
         })
