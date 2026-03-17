@@ -222,6 +222,9 @@
         document.getElementById("chat-widget-button").style.display = "flex";
       }
 
+      document.getElementById("chat-widget-input").addEventListener("keydown", function(e) {
+        if (e.key === "Enter") document.getElementById("chat-widget-send").click();
+      });
       document.getElementById("chat-widget-send").addEventListener("click", function() {
         let message = document.getElementById("chat-widget-input").value;
         if (message.trim() === "") return;
